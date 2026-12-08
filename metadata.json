@@ -1,0 +1,6 @@
+{
+  "name": "PulseHybrid",
+  "description": "Dark-mode, mobile-first Solana DeFi platform combining Phoenix-style Perpetual Futures and Binary Prediction Markets on Solana Devnet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
